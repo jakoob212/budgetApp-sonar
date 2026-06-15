@@ -1,1 +1,7 @@
 *.zip
+backEnd/.env
+backEnd/target/
+frontEnd/node_modules/
+frontEnd/dist/
+.idea/
+*.log
